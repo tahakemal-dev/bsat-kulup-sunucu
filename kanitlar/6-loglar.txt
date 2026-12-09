@@ -1,3 +1,0 @@
-::1 - - [09/Dec/2026:12:27:09 +0300] "GET / HTTP/1.1" 200 403 "-" "curl/8.18.0"
-::1 - - [09/Dec/2026:12:29:03 +0300] "GET /olmayan-sayfa HTTP/1.1" 404 162 "-" "curl/8.18.0"
-2026/12/09 11:49:53 [notice] 1419#1419: using inherited sockets from "5;6;"
